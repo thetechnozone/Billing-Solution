@@ -1,0 +1,32 @@
+PODS:
+  - AuthPlugin/Binary (1.2.1):
+    - GoNativeCore
+  - GoNativeCore (2.4.17):
+    - GoNativeCore/Binary (= 2.4.17)
+  - GoNativeCore/Binary (2.4.17)
+  - MedianIcons (1.0.8)
+  - SSZipArchive (2.6.0)
+
+DEPENDENCIES:
+  - AuthPlugin/Binary
+  - GoNativeCore
+  - MedianIcons
+  - SSZipArchive (~> 2.6.0)
+
+SPEC REPOS:
+  "git@github.com:gonativeio/gonative-specs.git":
+    - AuthPlugin
+    - GoNativeCore
+    - MedianIcons
+  trunk:
+    - SSZipArchive
+
+SPEC CHECKSUMS:
+  AuthPlugin: 6ff1ff493c6ee6cbc80f274ce8b12a599af005f0
+  GoNativeCore: 5d31da0787fef92a4599fccf8d7da24341b68675
+  MedianIcons: 3c9cd1c257123922fbb67997d33499ec68e08123
+  SSZipArchive: 8a6ee5677c8e304bebc109e39cf0da91ccef22ea
+
+PODFILE CHECKSUM: 0bf93c18b7b2cb72007cf1916d90bf640e6fad6f
+
+COCOAPODS: 1.16.2

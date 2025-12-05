@@ -1,0 +1,7 @@
+{
+  "core": "2.4.17",
+  "plugins": {
+    "AuthPlugin": "1.2.1"
+  },
+  "engineVersion": "1.0.74"
+}
